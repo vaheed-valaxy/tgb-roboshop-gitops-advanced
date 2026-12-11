@@ -157,7 +157,7 @@ serviceAccount:
 # Target Group Binding
 # ---------------------------------------------------
 targetGroupBinding:
-  enabled: false
+  enabled: true
   values:
     name: roboshop-dev-payment-tgb
     targetType: "ip"
