@@ -1,0 +1,13 @@
+{{ include "common.configmap" . }}
+---
+{{ include "common.secret" . }}
+---
+{{ include "common.serviceAccount" . }}
+---
+{{ include "common.service" . }}
+---
+{{ include "common.deployment" . }}
+---
+{{ include "common.hpa" . }}
+---
+{{ include "common.targetGroupBinding" . }}
