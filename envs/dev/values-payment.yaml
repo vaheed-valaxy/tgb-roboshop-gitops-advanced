@@ -113,8 +113,9 @@ startupProbe:
       path: /health
       port: 8080
     initialDelaySeconds: 10
-    failureThreshold: 15
+    failureThreshold: 20
     periodSeconds: 10
+    timeoutSeconds: 5
 readinessProbe:
   enabled: true
   values:
@@ -124,6 +125,7 @@ readinessProbe:
     initialDelaySeconds: 10
     failureThreshold: 5
     periodSeconds: 10
+    timeoutSeconds: 5
 livenessProbe:
   enabled: true
   values:
@@ -133,6 +135,7 @@ livenessProbe:
     initialDelaySeconds: 20
     failureThreshold: 5
     periodSeconds: 20
+    timeoutSeconds: 5
 # ---------------------------------------------------
 # Autoscaling
 # ---------------------------------------------------
