@@ -107,27 +107,33 @@ resources:
 startupProbe:
   enabled: true
   values:
-    tcpSocket:
+    httpGet:
+      path: /health
       port: 8080
     initialDelaySeconds: 10
-    failureThreshold: 15
+    failureThreshold: 20
     periodSeconds: 10
+    timeoutSeconds: 5
 readinessProbe:
   enabled: true
   values:
-    tcpSocket:
+    httpGet:
+      path: /health
       port: 8080
     initialDelaySeconds: 10
     failureThreshold: 5
     periodSeconds: 10
+    timeoutSeconds: 5
 livenessProbe:
   enabled: true
   values:
-    tcpSocket:
+    httpGet:
+      path: /health
       port: 8080
     initialDelaySeconds: 20
     failureThreshold: 5
     periodSeconds: 20
+    timeoutSeconds: 5
 # ---------------------------------------------------
 # Autoscaling
 # ---------------------------------------------------
