@@ -10,7 +10,7 @@ spec:
   # Allowed Git repositories
   # ============================================================
   sourceRepos:
-    - https://github.com/vaheed-valaxy/tgb-roboshop-gitops.git
+    - https://github.com/vaheed-valaxy/tgb-roboshop-gitops-advanced.git
 
   # ============================================================
   # Allowed destinations
