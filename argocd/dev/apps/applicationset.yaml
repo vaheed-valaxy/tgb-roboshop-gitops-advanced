@@ -13,11 +13,11 @@ spec:
               elements: 
                 - project: roboshop
                   env: dev
-                  repoURL: https://github.com/vaheed-valaxy/tgb-roboshop-gitops.git
+                  repoURL: https://github.com/vaheed-valaxy/tgb-roboshop-gitops-advanced.git
 
           # SERVICES (auto-discovered from ONE env only to avoid duplication)        
           - git:
-              repoURL: https://github.com/vaheed-valaxy/tgb-roboshop-gitops.git
+              repoURL: https://github.com/vaheed-valaxy/tgb-roboshop-gitops-advanced.git
               revision: main
               directories:
                 - path: helm-charts-new/services/*
